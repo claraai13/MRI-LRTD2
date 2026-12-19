@@ -1,0 +1,5 @@
+[
+  "tests/test_methods.py::test_hosvd_shapes",
+  "tests/test_methods.py::test_rpca_reconstruction",
+  "tests/test_methods.py::test_svd_shapes_and_rank"
+]
